@@ -4,15 +4,17 @@ metadata:
   name: task-pubsub
   namespace: tms
 spec:
-  type: pubsub.kafka
+  type: pubsub.rabbitmq
   version: v1
   metadata:
-    - name: brokers
-      value: "kafka:19092"
-    - name: authType
-      value: "none"
-    - name: initialOffset
-      value: "oldest"
+    - name: connectionString
+      value: "amqp://tms:tms@rabbitmq:5672"
+    - name: durable
+      value: "true"
+    - name: deletedWhenUnused
+      value: "false"
+    - name: deliveryMode
+      value: "2"
 ---
 apiVersion: dapr.io/v2alpha1
 kind: Subscription
