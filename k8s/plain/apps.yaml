@@ -154,7 +154,7 @@ spec:
     spec:
       containers:
         - name: task-service
-          image: localhost:5000/tms/task-service:latest
+          image: localhost:5000/tms/task-service:rabbitmq
           imagePullPolicy: Always
           ports:
             - containerPort: 8083
@@ -165,8 +165,12 @@ spec:
               value: http://user-service:8081
             - name: PROJECT_SERVICE_URL
               value: http://project-service:8082
-            - name: KAFKA_BOOTSTRAP_SERVERS
-              value: kafka:19092
+            - name: RABBITMQ_HOST
+              value: rabbitmq
+            - name: RABBITMQ_USERNAME
+              value: tms
+            - name: RABBITMQ_PASSWORD
+              value: tms
             - name: JWT_SECRET
               valueFrom:
                 secretKeyRef:
@@ -223,15 +227,19 @@ spec:
     spec:
       containers:
         - name: notification-service
-          image: localhost:5000/tms/notification-service:latest
+          image: localhost:5000/tms/notification-service:rabbitmq
           imagePullPolicy: Always
           ports:
             - containerPort: 8084
           env:
             - name: SPRING_DATASOURCE_URL
               value: jdbc:postgresql://notification-db:5432/notification_db
-            - name: KAFKA_BOOTSTRAP_SERVERS
-              value: kafka:19092
+            - name: RABBITMQ_HOST
+              value: rabbitmq
+            - name: RABBITMQ_USERNAME
+              value: tms
+            - name: RABBITMQ_PASSWORD
+              value: tms
             - name: JWT_SECRET
               valueFrom:
                 secretKeyRef:
@@ -288,15 +296,19 @@ spec:
     spec:
       containers:
         - name: audit-service
-          image: localhost:5000/tms/audit-service:latest
+          image: localhost:5000/tms/audit-service:rabbitmq
           imagePullPolicy: Always
           ports:
             - containerPort: 8085
           env:
             - name: SPRING_DATASOURCE_URL
               value: jdbc:postgresql://audit-db:5432/audit_db
-            - name: KAFKA_BOOTSTRAP_SERVERS
-              value: kafka:19092
+            - name: RABBITMQ_HOST
+              value: rabbitmq
+            - name: RABBITMQ_USERNAME
+              value: tms
+            - name: RABBITMQ_PASSWORD
+              value: tms
             - name: JWT_SECRET
               valueFrom:
                 secretKeyRef:
