@@ -1,0 +1,14 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  name: user-service-pod-failure
+  namespace: tms
+spec:
+  action: pod-failure
+  mode: all
+  selector:
+    namespaces:
+      - tms
+    labelSelectors:
+      app: user-service
+  duration: "90s"

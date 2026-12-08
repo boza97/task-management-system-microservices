@@ -1,0 +1,7 @@
+konfiguracija,stanje,aplikacije_cpu,dapr_cpu,infrastruktura_cpu,ukupno_cpu,aplikacije_mem,dapr_mem,infrastruktura_mem,ukupno_mem
+M,mirovanje,2,0,7,9,395,0,50,445
+A,mirovanje,20,0,57,77,1998,0,1261,3260
+B,mirovanje,15,12,60,87,2147,254,1252,3652
+M,opterecenje,149,0,26,175,401,0,52,453
+A,opterecenje,458,0,104,562,2134,0,1263,3397
+B,opterecenje,519,115,129,763,2256,270,1259,3786

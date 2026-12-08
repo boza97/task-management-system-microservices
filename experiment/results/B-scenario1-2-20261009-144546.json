@@ -1,0 +1,291 @@
+{
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 180153.4222
+  },
+  "metrics": {
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 2701,
+        "rate": 14.992776529115527
+      }
+    },
+    "http_req_failed": {
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 8405
+      },
+      "thresholds": {
+        "rate<0.05": {
+          "ok": true
+        }
+      },
+      "type": "rate"
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.004611100535395597,
+        "min": 0,
+        "med": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "max": 1.4608
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 0,
+        "min": 0,
+        "max": 1
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.005692742415229031,
+        "min": 0,
+        "med": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "max": 1.5663
+      }
+    },
+    "ep_statuses": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 1.5062,
+        "med": 3.4884,
+        "p(95)": 4.9226,
+        "p(99)": 8.1403,
+        "max": 20.5521,
+        "avg": 3.639710551647536
+      }
+    },
+    "checks": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 8403,
+        "fails": 0
+      }
+    },
+    "ep_tasks": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 18.1192,
+        "max": 52.073,
+        "avg": 10.823999259533494,
+        "min": 7.0244,
+        "med": 10.5354,
+        "p(95)": 14.2756
+      }
+    },
+    "ep_projects": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 9.095811106997404,
+        "min": 5.5431,
+        "med": 8.9148,
+        "p(95)": 11.829,
+        "p(99)": 14.1023,
+        "max": 33.7807
+      }
+    },
+    "ep_create_task": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 28.380393000000023,
+        "min": 20.9977,
+        "med": 27.28,
+        "p(95)": 37.466125,
+        "p(99)": 50.75399599999998,
+        "max": 57.2158
+      }
+    },
+    "vus_max": {
+      "values": {
+        "value": 50,
+        "min": 50,
+        "max": 50
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 16.5502,
+        "med": 23.7059,
+        "p(95)": 52.4161,
+        "p(99)": 71.836,
+        "max": 115.3664,
+        "avg": 26.938784931506774
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 14.961859999999996,
+        "p(99)": 30.180467999999973,
+        "max": 93.607,
+        "avg": 8.596605806067796,
+        "min": 1.5062,
+        "med": 8.6304
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 256918642,
+        "rate": 1426110.2501554368
+      }
+    },
+    "http_req_blocked": {
+      "contains": "time",
+      "values": {
+        "p(99)": 0,
+        "max": 28.1964,
+        "avg": 0.009240987507436052,
+        "min": 0,
+        "med": 0,
+        "p(95)": 0
+      },
+      "type": "trend"
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 1.5062,
+        "med": 8.6304,
+        "p(95)": 14.961859999999996,
+        "p(99)": 30.180467999999973,
+        "max": 93.607,
+        "avg": 8.596605806067796
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 8405,
+        "rate": 46.65467853654795
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.3805557406305766,
+        "min": 0,
+        "med": 0,
+        "p(95)": 1.0005,
+        "p(99)": 1.5241719999999972,
+        "max": 24.822
+      }
+    },
+    "http_req_tls_handshaking": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "p(95)": 0,
+        "p(99)": 0,
+        "max": 0
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 3875495,
+        "rate": 21512.191956573337
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 8.210357323021992,
+        "min": 1.5062,
+        "med": 8.2347,
+        "p(95)": 14.282259999999985,
+        "p(99)": 29.79809199999996,
+        "max": 93.607
+      }
+    }
+  },
+  "setup_data": {
+    "readProjectId": "010964ac-37f0-4c4a-9b5c-ce7288746f51",
+    "token": "eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiI4ZDQ3OGExOS0xZGMzLTQzMmMtODM1MC0xM2ZiMDU2OTM1MDQiLCJmaXJzdE5hbWUiOiJCZW5jaCIsImxhc3ROYW1lIjoiVXNlciIsImVtYWlsIjoiYmVuY2hAdG1zLmxvY2FsIiwicm9sZXMiOlsiVVNFUiJdLCJpYXQiOjE3OTE1NTAwNDIsImV4cCI6MTc5MTU1MzY0Mn0.4mg-VmyH-4MvqldpbG_dMoavQY9aSiTFy2avRBg8p97-fY_fQqx2_gGc7h2ZASlT",
+    "writeProjectId": "f4f7803a-fb77-48bd-969d-c8ebb1bc1b04"
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [],
+    "checks": [
+        {
+          "name": "statuses uspesan",
+          "path": "::statuses uspesan",
+          "id": "73902b016b86bc0d2556f1a1c9ca5cb2",
+          "passes": 2701,
+          "fails": 0
+        },
+        {
+          "name": "projects uspesan",
+          "path": "::projects uspesan",
+          "id": "3bac5142b331d8bd7d8172b6502bfc71",
+          "passes": 2701,
+          "fails": 0
+        },
+        {
+          "fails": 0,
+          "name": "tasks uspesan",
+          "path": "::tasks uspesan",
+          "id": "a10c16b6f13fde99e483b1020b69effa",
+          "passes": 2701
+        },
+        {
+          "path": "::create_task uspesan",
+          "id": "1e5b9179bf6c0d27b70b95cc6086e9a7",
+          "passes": 300,
+          "fails": 0,
+          "name": "create_task uspesan"
+        }
+      ]
+  },
+  "options": {
+    "noColor": false,
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "p(95)",
+      "p(99)",
+      "max"
+    ],
+    "summaryTimeUnit": ""
+  }
+}

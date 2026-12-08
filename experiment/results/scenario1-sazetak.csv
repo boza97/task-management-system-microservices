@@ -1,0 +1,13 @@
+konfiguracija,krajnja_tacka,medijana_ms,p95_ms,p99_ms,zahteva_po_s,greske_procenat,ponavljanja
+M,statuses,2.2,3.6,5.0,46.7,0,3
+M,projects,2.2,3.4,4.3,46.7,0,3
+M,tasks,3.7,6.1,16.3,46.7,0,3
+M,create_task,7.0,9.3,11.0,46.7,0,3
+A,statuses,3.6,5.0,7.5,46.7,0,3
+A,projects,6.7,9.1,10.6,46.7,0,3
+A,tasks,8.1,11.1,14.3,46.7,0,3
+A,create_task,16.7,22.2,83.3,46.7,0,3
+B,statuses,3.5,5.4,8.2,46.6,0,3
+B,projects,8.9,12.9,16.2,46.6,0,3
+B,tasks,10.4,14.7,18.7,46.6,0,3
+B,create_task,27.4,37.5,50.8,46.6,0,3

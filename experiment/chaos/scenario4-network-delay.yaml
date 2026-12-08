@@ -1,0 +1,19 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: user-service-network-delay
+  namespace: tms
+spec:
+  action: delay
+  mode: all
+  selector:
+    namespaces:
+      - tms
+    labelSelectors:
+      app: user-service
+  delay:
+    latency: "300ms"
+    jitter: "50ms"
+    correlation: "50"
+  direction: to
+  duration: "90s"

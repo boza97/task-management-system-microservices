@@ -1,0 +1,9 @@
+konfiguracija,krajnja_tacka,uspesnih,neuspesnih,greske_procenat,medijana_ms,p95_ms
+A,create_task,0,432,100.0,2998.4,4923.2
+A,projects,64,3560,98.23,762.2,1409.5
+A,statuses,3663,0,0.0,2087.5,3364.0
+A,tasks,65,3417,98.13,2621.8,4021.8
+B,create_task,0,450,100.0,5.5,650.6
+B,projects,47,4003,98.84,6.3,9.6
+B,statuses,4050,0,0.0,3.2,4.4
+B,tasks,47,4003,98.84,6.9,11.0
