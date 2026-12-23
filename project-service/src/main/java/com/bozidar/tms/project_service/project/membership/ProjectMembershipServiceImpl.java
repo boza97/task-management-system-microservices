@@ -43,6 +43,10 @@ public class ProjectMembershipServiceImpl implements ProjectMembershipService {
             throw new AccessDeniedException("Not allowed to add members");
         }
 
+        if (request.role() == ProjectRole.PROJECT_MANAGER && !project.isOwner(currentUser.id())) {
+            throw new AccessDeniedException("Only owner can assign project manager role");
+        }
+
         UserResponse member = userClient.getUser(request.userId())
                                         .orElseThrow(() -> new ResourceNotFoundException("User not found"));
 
